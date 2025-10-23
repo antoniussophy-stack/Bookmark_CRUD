@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./image/bookmark.png">
+    <title>Bookmark</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <div class="container ">
+        <div class="title py-5 d-flex justify-content-center align-items-center">
+            <h1>Bookmarker</h1>
+        </div>
+        <div class=" d-flex justify-content-center py-4">
+            <h2 class="fs-3 Favorite-bookmark">
+                <i class="fa-solid fa-bookmark"></i>
+                Bookmark your favorite sites
+                <i class="fa-solid fa-bookmark"></i>
+            </h2>
+        </div>
+        <div class="Contant-form">
+            <div class="mb-3">
+                <label for="BookmarkName">
+                    <i class="fa-solid fa-book-bookmark mb-2"></i>
+                    Site Name </label>
+                <input class="form-control m-2" type="text" id="BookmarkName" placeholder="Bookmark Name"
+                    oninput="Regex(nameRegex,this)">
+            </div>
+            <div class="mb-3">
+                <label for="siteUrl">
+                    <i class="fa-solid fa-book-bookmark mb-2"></i>
+                    site Url </label>
+                <input class="form-control m-2" type="url" id="siteUrl" placeholder="site Url"
+                    oninput="Regex(urlRegex,this)">
+            </div>
+        </div>
+        <div class="d-flex justify-content-center pb-3 side">
+            <button class="btn btn-warning px-5 py-1 my-2" onclick="AddSite()">submit</button>
+        </div>
+        <div>
+            <div class="row g-0 mt-3">
+                <div class="col-2 bg-secondary ">
+                    <h5 class="bg-light text-center p-2 mb-1">index</h5>
+                </div>
+                <div class="col-4 bg-secondary">
+                    <h5 class="bg-light text-center p-2 mb-1">Website Name</h5>
+                </div>
+                <div class="col-3 bg-success">
+                    <h5 class="bg-light text-center p-2 mb-1">Visit</h5>
+                </div>
+                <div class="col-3 bg-danger">
+                    <h5 class="bg-light text-center p-2 mb-1">Delete</h5>
+                </div>
+            </div>
+            <div id="sites">
+
+            </div>
+        </div>
+    </div>
+
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./JS/index.js"></script>
+</body>
+
+</html>
